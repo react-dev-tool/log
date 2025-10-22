@@ -1,0 +1,31 @@
+{
+  "name": "log",
+  "version": "1.0.8",
+  "description": "esbuild plugin for compiling libraries compatible with React 18 server and client component, Nextjs13, Remix, etc.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/react-dev-tool/log.git"
+  },
+  "keywords": [
+    "react",
+    "nextjs",
+    "esbuild",
+    "esbuild-plugin",
+    "useclient",
+    "tsup",
+    "typescript",
+    "react18",
+    "react-server-components",
+    "react-client-components",
+    "use client",
+    "rsc compatible"
+  ],
+  "author": "Mayank Kumar Chaudhari <https://mayank-chaudhari.vercel.app>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/react-dev-tool/log/issues"
+  },
+  "homepage": "https://github.com/react-dev-tool/log#readme"
+}
